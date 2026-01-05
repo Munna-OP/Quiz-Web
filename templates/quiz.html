@@ -1,0 +1,15 @@
+<form method="post">
+    {% csrf_token %}
+    {% for q in questions %}
+        <div class="card">
+            <h3>{{ q.q }}</h3>
+            {% for option in q.o %}
+                <label>
+                    <input type="radio" name="q{{ forloop.parentloop.counter0 }}" value="{{ option }}">
+                    {{ option }}
+                </label><br>
+            {% endfor %}
+        </div>
+    {% endfor %}
+    <button class="btn">Submit Quiz</button>
+</form>

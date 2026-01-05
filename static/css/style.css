@@ -1,0 +1,29 @@
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: 'Segoe UI', sans-serif;
+
+  background: linear-gradient(135deg, #020617, #0f172a, #1e293b);
+  background-size: 300% 300%;
+  animation: gradientMove 12s ease infinite;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #e5e7eb;
+}
+
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.card {
+  background: rgba(30, 41, 59, 0.9);
+  padding: 25px;
+  border-radius: 16px;
+  width: 420px;
+  margin: 15px auto;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+}
